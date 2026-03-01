@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Looks E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="images/product2.jpeg" alt="Logo">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to The Looks</h1>
+            <p>Exquisite Perfumes for Everyone</p>
+            <button onclick="location.href='#products'">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="product-card">
+            <img src="images/lookslogo.jpeg" alt="theLooks">
+
+            <div class="product-basic">
+                <h3>Ozone</h3>
+                <p class="price">PKR 3000</p>
+                <button onclick="addToCart()">Buy Now</button>
+            </div>
+
+            <div class="product-hover">
+                <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+                <button onclick="addToCart()">Buy Now</button>
+            </div>
+        </div>
+        <div class="product-card">
+            <img src="images/product1.jpeg" alt="theLooks">
+            <h3>Ozone</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/product3.jpeg" alt="theLooks">
+            <h3>Noir Rouge</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/product4.jpeg" alt="theLooks">
+            <h3>Luxura Rose</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/ml1.jpeg" alt="theLooks">
+            <h3>Aurora Bloom (unisex)</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/ml6.jpeg" alt="theLooks">
+            <h3>theLooks</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/ml4.jpeg" alt="theLooks">
+            <h3>theLooks</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="addToCart()">Buy Now</button>
+        </div>
+        <div class="product-card">
+            <img src="images/ml7.jpeg" alt="contact">
+            <h3>theLooks</h3>
+            <p>PKR 3000</p>
+            <p>Fragrance Type: Citrus Aromatic, Woody Floral</p>
+            <button onclick="location.href='#contact'">Buy Now</button>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-us" id="about">
+        <div class="about-image">
+            <img src="images/product4.jpeg" alt="About Us">
+        </div>
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>The Looks is dedicated to crafting exquisite perfumes that appeal to all senses. Our passion is to
+                provide unique fragrances for everyone, combining luxury, elegance, and sophistication in every bottle.
+                Explore our collection and discover your signature scent.</p>
+            <button onclick="location.href='#products'">Explore Products</button>
+        </div>
+    </section>
+
+    <!-- Customer Form -->
+    <section class="customer-form" id="contact">
+        <h2>Customer Details</h2>
+        <!-- <form onsubmit="submitForm(event)">
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" required>
+
+            <label for="address">Address</label>
+            <textarea id="address" rows="4" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form> -->
+
+
+        <form action="https://formspree.io/f/xojnkknd" method="POST">
+            <label>
+                Full Name:
+                <input type="Name" name="Name">
+            </label>
+            <label>
+                Address:
+                <input type="Address" name="Address">
+            </label>
+            <label>
+                Your email:
+                <input type="email" name="email">
+            </label>
+            <label>
+                Your message:
+                <textarea name="message"></textarea>
+            </label>
+            <!-- your other form fields go here -->
+            <button type="submit">Send</button>
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 The Looks. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
